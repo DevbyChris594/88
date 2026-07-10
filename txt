@@ -1,0 +1,71 @@
+Create a sleek, modern, premium streetwear website for a brand called £ighty£ight.
+
+The website should feel bold, exclusive, stylish, and urban with a luxury streetwear aesthetic. Focus on simplicity, smooth interactions, and a clean premium look.
+
+Design:
+	•	Dark luxury theme
+	•	Black, white, charcoal grey with subtle silver accents
+	•	Large modern typography
+	•	Smooth scrolling animations
+	•	Minimal and clean layout
+	•	Mobile-first responsive design
+	•	High-end streetwear aesthetic inspired by modern fashion culture
+
+Homepage sections:
+	1.	Hero Section
+
+	•	Full-screen image/video background
+	•	Large text: “Wear the Culture. Own the Moment.”
+	•	Buttons:
+	•	Shop Collection
+	•	New Drop
+
+	2.	Featured Products
+
+	•	Hoodies
+	•	Graphic Tees
+	•	Cargo Pants
+	•	Jackets
+	•	Accessories
+
+	3.	Product Cards
+Each product should contain:
+
+	•	Product image
+	•	Product name
+	•	Price in ₦
+	•	Size selection (S, M, L, XL)
+	•	Quantity selector
+	•	Add to Cart button
+	•	Hover animation
+
+	4.	Cart Functionality
+Instead of a normal checkout:
+
+	•	Show selected products in a cart panel
+	•	Automatically calculate and display the total price
+	•	Display selected sizes and quantities
+	•	Show subtotal and total amount
+
+	5.	WhatsApp Order System
+Create a large “Order on WhatsApp” button.
+
+When clicked:
+	•	Redirect user to WhatsApp
+	•	Automatically generate a message like:
+
+    Hello £ighty£ight,
+
+I want to place an order:
+
+Product: Oversized Hoodie
+Size: L
+Quantity: 2
+Price: ₦25,000
+
+Product: Graphic Tee
+Size: M
+Quantity: 1
+Price: ₦12,000
+
+Total: ₦37,000
